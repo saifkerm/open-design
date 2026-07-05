@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "bibli-design-system-mr8ba6sz",
+  "title": "Bibli Design System",
+  "version": "0.1.0",
+  "description": "--- name: bibli-design-system description: Concevoir des interfaces mobiles sombres pour le suivi de manhwas avec les tokens, composants, états et règles de Bibli. user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
