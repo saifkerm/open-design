@@ -1,0 +1,19 @@
+{
+  "candidateId": "ae67c79f-2676-4036-8ef3-62741264ac17",
+  "projectId": "brand-saifkerm-350930",
+  "runId": "7ff81466-b093-46a6-9c63-3990aee21cd6",
+  "conversationId": "76157fb0-7a83-4aad-97ab-023eba5d08b8",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1783285238398
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2998,
+      "copied": true
+    }
+  ]
+}
